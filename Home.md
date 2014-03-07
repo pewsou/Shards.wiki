@@ -6,4 +6,7 @@ It includes:
 * Implementation of Knapsack 0-1 algorithm (Python);
 * Shredding utility - takes file(s) or directory and rewrites each file with garbage (Haskell);
 * git scripts (Python);
-* scripts for image processing class (Matlab);
+* scripts for image processing class (Matlab); includes:
+* * fourier transform applications: shift/rotation detection + scaling
+* * Floyd algorithm
+* * Connected components algorithm
