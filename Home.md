@@ -1,5 +1,6 @@
 Welcome to the Shards wiki!
-This is a collection of code snippets which I write for my private purposes.
+This is a collection of code snippets which I write for private purposes.
+
 
 It includes:
 * Implementation of Knuth-Morris-Pratt algorithm (Python);
@@ -10,3 +11,5 @@ It includes:
 * * fourier transform applications: shift/rotation detection + scaling
 * * Floyd algorithm
 * * Connected components algorithm
+* Obj-C: 
+* * unique identity generator
